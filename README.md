@@ -88,7 +88,7 @@ Trabajo final en equipo (Grupo 4): **Iam Salvador Cordova Peña**, **Luisa Valen
 
 ## 📄 Documentación
 
-La presentación completa — diagnóstico, arquitectura objetivo, endurecimiento y las evidencias del Anexo D — está disponible en [**este PDF**](./DOC_PLACEHOLDER).
+La presentación completa — diagnóstico, arquitectura objetivo, endurecimiento y las evidencias del Anexo D — está disponible en [**este PDF**](./UPC-PRE-202620-1ACB0025-7629-PRESENTACION-TB2-Grupo4-AnexoD.pptx.pdf).
 
 ## ⚠️ Aviso
 
